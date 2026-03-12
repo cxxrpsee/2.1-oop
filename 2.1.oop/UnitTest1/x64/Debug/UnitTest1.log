@@ -1,0 +1,26 @@
+﻿  pch.cpp
+  Line.cpp
+  Source.cpp
+  Generating Code...
+  UnitTest1.cpp
+Source.obj : error LNK2005: "public: __cdecl Line::Line(class Line const &)" (??0Line@@QEAA@AEBV0@@Z) already defined in Line.obj
+Source.obj : error LNK2005: "public: __cdecl Line::Line(double,double)" (??0Line@@QEAA@NN@Z) already defined in Line.obj
+Source.obj : error LNK2005: "public: __cdecl Line::Line(void)" (??0Line@@QEAA@XZ) already defined in Line.obj
+Source.obj : error LNK2005: "public: __cdecl Line::~Line(void)" (??1Line@@QEAA@XZ) already defined in Line.obj
+Source.obj : error LNK2005: "public: class Line & __cdecl Line::operator=(class Line const &)" (??4Line@@QEAAAEAV0@AEBV0@@Z) already defined in Line.obj
+Source.obj : error LNK2005: "class std::basic_istream<char,struct std::char_traits<char> > & __cdecl operator>>(class std::basic_istream<char,struct std::char_traits<char> > &,class Line &)" (??5@YAAEAV?$basic_istream@DU?$char_traits@D@std@@@std@@AEAV01@AEAVLine@@@Z) already defined in Line.obj
+Source.obj : error LNK2005: "class std::basic_ostream<char,struct std::char_traits<char> > & __cdecl operator<<(class std::basic_ostream<char,struct std::char_traits<char> > &,class Line const &)" (??6@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV01@AEBVLine@@@Z) already defined in Line.obj
+Source.obj : error LNK2005: "public: __cdecl Line::operator class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >(void)const " (??BLine@@QEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ) already defined in Line.obj
+Source.obj : error LNK2005: "public: class Line __cdecl Line::operator++(int)" (??ELine@@QEAA?AV0@H@Z) already defined in Line.obj
+Source.obj : error LNK2005: "public: class Line & __cdecl Line::operator++(void)" (??ELine@@QEAAAEAV0@XZ) already defined in Line.obj
+Source.obj : error LNK2005: "public: class Line __cdecl Line::operator--(int)" (??FLine@@QEAA?AV0@H@Z) already defined in Line.obj
+Source.obj : error LNK2005: "public: class Line & __cdecl Line::operator--(void)" (??FLine@@QEAAAEAV0@XZ) already defined in Line.obj
+Source.obj : error LNK2005: "public: double __cdecl Line::GetFirst(void)const " (?GetFirst@Line@@QEBANXZ) already defined in Line.obj
+Source.obj : error LNK2005: "public: double __cdecl Line::GetSecond(void)const " (?GetSecond@Line@@QEBANXZ) already defined in Line.obj
+Source.obj : error LNK2005: "public: void __cdecl Line::SetFirst(double)" (?SetFirst@Line@@QEAAXN@Z) already defined in Line.obj
+Source.obj : error LNK2005: "public: void __cdecl Line::SetSecond(double)" (?SetSecond@Line@@QEAAXN@Z) already defined in Line.obj
+Source.obj : error LNK2005: "private: static void __cdecl Line::ValidateFirst(double)" (?ValidateFirst@Line@@CAXN@Z) already defined in Line.obj
+Source.obj : error LNK2005: "class Line __cdecl makeLine(double,double)" (?makeLine@@YA?AVLine@@NN@Z) already defined in Line.obj
+Source.obj : error LNK2005: "public: double __cdecl Line::root(void)const " (?root@Line@@QEBANXZ) already defined in Line.obj
+     Creating library C:\Users\Артём\source\repos\2.1.oop\x64\Debug\UnitTest1.lib and object C:\Users\Артём\source\repos\2.1.oop\x64\Debug\UnitTest1.exp
+C:\Users\Артём\source\repos\2.1.oop\x64\Debug\UnitTest1.dll : fatal error LNK1169: one or more multiply defined symbols found
